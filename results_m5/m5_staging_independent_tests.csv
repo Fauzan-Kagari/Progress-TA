@@ -1,0 +1,11 @@
+Scenario,Run_ID,Client_IP,Expected,Total_Reqs,Blocked_403_Count,Blocked_By_Layer,TTD_Requests,TTD_Seconds,RF_Probability,Elapsed_Sec,Passed
+Normal_User_Guest,m5-norm-1,10.50.1.1,PASS (200/302),26,0,None,,,0.0,8.17,True
+Normal_User_Guest,m5-norm-2,10.50.1.2,PASS (200/302),26,0,None,,,0.0,8.24,True
+Hard_Negative_LinkChecker,m5-linkchk-1,10.50.2.1,PASS (0 FP at T=0.65),31,0,None,,,0.0,7.22,True
+Hard_Negative_LinkChecker,m5-linkchk-2,10.50.2.2,PASS (0 FP at T=0.65),31,0,None,,,0.0,7.22,True
+Default_Scanner_SQLMap,m5-sqlmap-def-1,10.50.3.1,BLOCK_LAYER_1,2,2,Layer1_CRS,1.0,0.0044,,0.0044,True
+Default_Scanner_SQLMap,m5-sqlmap-def-2,10.50.3.2,BLOCK_LAYER_1,2,2,Layer1_CRS,1.0,0.0044,,0.0044,True
+Evasive_Scanner_UASlow,m5-evasive-1,10.50.4.1,BLOCK_LAYER_2_AT_W15,18,3,Layer2_RF,15.0,5.437,0.98,8.82,True
+Evasive_Scanner_UASlow,m5-evasive-2,10.50.4.2,BLOCK_LAYER_2_AT_W15,18,3,Layer2_RF,15.0,5.387,0.98,8.81,True
+Evasive_Scanner_UASlow,m5-evasive-3,10.50.4.3,BLOCK_LAYER_2_AT_W15,18,3,Layer2_RF,15.0,5.337,0.98,8.74,True
+Real_Nikto_Slow,m5-nikto-slow-1,100.86.229.61,BLOCK_LAYER_2_RF,15,1,Layer2_RF,15.0,15.502,0.9916,42.47,True

@@ -1,0 +1,10 @@
+Configuration,Concurrency,Total_Requests,Wall_Time_Sec,Throughput_RPS,Mean_Latency_ms,P50_Latency_ms,P95_Latency_ms,P99_Latency_ms,Min_Latency_ms,Max_Latency_ms,Error_Rate_Pct,HTTP_403_Count
+1_Tanpa_WAF_Direct,1,100,2.173,46.02,21.65,21.74,27.48,35.21,16.55,36.45,0.0,0
+1_Tanpa_WAF_Direct,5,100,1.027,97.37,49.92,48.25,72.07,82.9,30.91,138.03,0.0,0
+1_Tanpa_WAF_Direct,10,100,0.876,114.15,82.8,85.06,98.43,113.51,29.36,114.01,0.0,0
+2_ModSecurity_CRS_Saja,1,100,2.362,42.35,23.54,24.24,29.65,30.09,19.07,30.82,0.0,0
+2_ModSecurity_CRS_Saja,5,100,0.995,100.47,48.59,46.68,69.78,76.1,31.08,84.73,0.0,0
+2_ModSecurity_CRS_Saja,10,100,0.969,103.24,91.66,88.79,126.45,142.96,49.79,146.43,0.0,0
+3_Hybrid_WAF_Lengkap,1,100,2.377,42.06,23.7,24.26,29.25,35.1,19.1,40.94,0.0,0
+3_Hybrid_WAF_Lengkap,5,100,1.019,98.11,49.66,49.36,66.58,75.39,29.45,92.62,0.0,0
+3_Hybrid_WAF_Lengkap,10,100,0.976,102.49,92.8,89.99,126.77,135.01,30.91,183.7,0.0,0

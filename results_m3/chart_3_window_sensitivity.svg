@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="263" style="background:#ffffff;font-family:Segoe UI,Arial,sans-serif;border:1px solid #e2e8f0;border-radius:8px">
+<text x="360.0" y="28" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">Sensitivitas Ukuran Sliding Window (W = 5, 10, 15, 20, 30) - F1-Score (%)</text>
+<text x="235" y="65.68" text-anchor="end" font-size="12" fill="#334155">Window W = 5 (FPR: 0.90%)</text>
+<rect x="245" y="48" width="395" height="26" fill="#f1f5f9" rx="4"/>
+<rect x="245" y="48" width="393.0" height="26" fill="#0284c7" rx="4"/>
+<text x="646.0" y="65.68" font-size="12" font-weight="bold" fill="#0f172a">99.49%</text>
+<text x="235" y="103.68" text-anchor="end" font-size="12" fill="#334155">Window W = 10 (FPR: 1.01%)</text>
+<rect x="245" y="86" width="395" height="26" fill="#f1f5f9" rx="4"/>
+<rect x="245" y="86" width="393.6" height="26" fill="#0284c7" rx="4"/>
+<text x="646.6" y="103.68" font-size="12" font-weight="bold" fill="#0f172a">99.64%</text>
+<text x="235" y="141.68" text-anchor="end" font-size="12" fill="#334155">Window W = 15 (FPR: 1.14%)</text>
+<rect x="245" y="124" width="395" height="26" fill="#f1f5f9" rx="4"/>
+<rect x="245" y="124" width="393.5" height="26" fill="#0284c7" rx="4"/>
+<text x="646.5" y="141.68" font-size="12" font-weight="bold" fill="#0f172a">99.61%</text>
+<text x="235" y="179.68" text-anchor="end" font-size="12" fill="#334155">Window W = 20 (FPR: 1.75%)</text>
+<rect x="245" y="162" width="395" height="26" fill="#f1f5f9" rx="4"/>
+<rect x="245" y="162" width="392.8" height="26" fill="#0284c7" rx="4"/>
+<text x="645.8" y="179.68" font-size="12" font-weight="bold" fill="#0f172a">99.43%</text>
+<text x="235" y="217.68" text-anchor="end" font-size="12" fill="#334155">Window W = 30 (FPR: 0.00%)</text>
+<rect x="245" y="200" width="395" height="26" fill="#f1f5f9" rx="4"/>
+<rect x="245" y="200" width="395.0" height="26" fill="#0284c7" rx="4"/>
+<text x="648.0" y="217.68" font-size="12" font-weight="bold" fill="#0f172a">100.00%</text>
+</svg>

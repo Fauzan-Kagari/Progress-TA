@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="225" style="background:#ffffff;font-family:Segoe UI,Arial,sans-serif;border:1px solid #e2e8f0;border-radius:8px">
+<text x="360.0" y="28" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">Perbandingan Recall Deteksi Scanning (Run-Balanced 5-Fold GroupKFold)</text>
+<text x="235" y="65.68" text-anchor="end" font-size="12" fill="#334155">CRS Rule 913 (Scanner Detection)</text>
+<rect x="245" y="48" width="395" height="26" fill="#f1f5f9" rx="4"/>
+<rect x="245" y="48" width="65.8" height="26" fill="#ef4444" rx="4"/>
+<text x="318.8" y="65.68" font-size="12" font-weight="bold" fill="#0f172a">16.67%</text>
+<text x="235" y="103.68" text-anchor="end" font-size="12" fill="#334155">CRS Full Anomaly Score (>= 5)</text>
+<rect x="245" y="86" width="395" height="26" fill="#f1f5f9" rx="4"/>
+<rect x="245" y="86" width="331.3" height="26" fill="#f59e0b" rx="4"/>
+<text x="584.3" y="103.68" font-size="12" font-weight="bold" fill="#0f172a">83.87%</text>
+<text x="235" y="141.68" text-anchor="end" font-size="12" fill="#334155">Random Forest (14 Fitur Hybrid)</text>
+<rect x="245" y="124" width="395" height="26" fill="#f1f5f9" rx="4"/>
+<rect x="245" y="124" width="395.0" height="26" fill="#10b981" rx="4"/>
+<text x="648.0" y="141.68" font-size="12" font-weight="bold" fill="#0f172a">100.00%</text>
+<text x="235" y="179.68" text-anchor="end" font-size="12" fill="#334155">Random Forest (10 Fitur Perilaku)</text>
+<rect x="245" y="162" width="395" height="26" fill="#f1f5f9" rx="4"/>
+<rect x="245" y="162" width="395.0" height="26" fill="#3b82f6" rx="4"/>
+<text x="648.0" y="179.68" font-size="12" font-weight="bold" fill="#0f172a">100.00%</text>
+</svg>

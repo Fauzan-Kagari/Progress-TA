@@ -1,0 +1,50 @@
+{
+  "generated_at_utc": "2026-12-03T09:54:14.860431+00:00",
+  "sklearn_version": "1.9.1",
+  "features_10_behavior": [
+    "mean_num_params",
+    "max_payload_len",
+    "mean_payload_len",
+    "sensitive_path_ratio",
+    "unique_endpoints",
+    "error_404_ratio",
+    "error_total_ratio",
+    "request_rate_per_sec",
+    "mean_interval",
+    "std_interval"
+  ],
+  "rf_hyperparams": {
+    "n_estimators": 200,
+    "max_depth": 12,
+    "min_samples_leaf": 2,
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "datasets": {
+    "primary_rolepath": {
+      "windows": 14647,
+      "runs": 155
+    },
+    "secondary_ait_russellmitchell": {
+      "parsed_requests": 72897,
+      "windows": 13913,
+      "runs": 316,
+      "normal_windows": 12446,
+      "scanning_windows": 1467,
+      "tools": {
+        "ait_mail_normal": 6608,
+        "ait_cloud_normal": 5216,
+        "ait_dirb": 856,
+        "ait_intranet_normal": 622,
+        "ait_wpscan": 611
+      }
+    },
+    "secondary_csic_2010": {
+      "requests": 61065,
+      "normal": 36000,
+      "anomalous": 25065
+    }
+  },
+  "model_v3_path": "C:\\Users\\fauza\\Downloads\\TA\\results_m3_v3\\rf_hybrid_waf_w15_behavior10_combined_v3.joblib",
+  "chart_path": "C:\\Users\\fauza\\Downloads\\TA\\results_m3_v3\\m3_v3_cross_dataset_comparison.png"
+}

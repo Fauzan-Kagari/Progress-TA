@@ -1,0 +1,129 @@
+{
+  "model_version": "M3_v2_audited",
+  "trained_at_utc": "2026-11-25T06:09:26.314892+00:00",
+  "training_scope": "Full W=15 dataset with run_id-balanced sample_weight (bukan model dari test fold)",
+  "dataset_summary": {
+    "total_windows_w15": 14647,
+    "normal_windows": 263,
+    "scanning_windows": 14384,
+    "total_runs": 155,
+    "normal_runs": 35,
+    "scanning_runs": 120
+  },
+  "feature_order_14_hybrid": [
+    "mean_num_params",
+    "max_payload_len",
+    "mean_payload_len",
+    "sensitive_path_ratio",
+    "unique_endpoints",
+    "error_404_ratio",
+    "error_total_ratio",
+    "request_rate_per_sec",
+    "mean_interval",
+    "std_interval",
+    "scanner_rule_913_hits",
+    "mean_crs_rule_count",
+    "max_anomaly_score",
+    "ua_scanner_ratio"
+  ],
+  "feature_order_10_behavior": [
+    "mean_num_params",
+    "max_payload_len",
+    "mean_payload_len",
+    "sensitive_path_ratio",
+    "unique_endpoints",
+    "error_404_ratio",
+    "error_total_ratio",
+    "request_rate_per_sec",
+    "mean_interval",
+    "std_interval"
+  ],
+  "window_size": 15,
+  "window_step_offline": 5,
+  "selected_threshold_14_hybrid": 0.65,
+  "selected_threshold_10_behavior": 0.7,
+  "nested_fold_thresholds_14": [
+    0.3,
+    0.6,
+    0.65,
+    0.7,
+    0.65
+  ],
+  "hyperparameters": {
+    "n_estimators": 200,
+    "max_depth": 12,
+    "min_samples_leaf": 2,
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "library_versions": {
+    "python": "3.13.0",
+    "scikit_learn": "1.9.0",
+    "pandas": "3.0.3",
+    "numpy": "2.5.0",
+    "joblib": "1.5.3"
+  },
+  "staging_compatibility_note": "Model diekspor di scikit-learn 1.9.0. Sebelum deploy produksi ke server Ubuntu (scikit-learn 1.7.2), jalankan train_evaluate_m3_v2.py langsung di Python server agar versi pickle identik dan bebas InconsistentVersionWarning.",
+  "metrics_summary_run_balanced": {
+    "rf14_t05": {
+      "Accuracy": 0.996103896103896,
+      "Precision": 0.992268041237114,
+      "Recall": 1.0,
+      "F1_Score": 0.9961190168175941,
+      "ROC_AUC": 1.0,
+      "FPR": 0.007792207792207788,
+      "TP_Raw": 14384,
+      "TN_Raw": 260,
+      "FP_Raw": 3,
+      "FN_Raw": 0
+    },
+    "rf14_nested": {
+      "Accuracy": 0.996103896103896,
+      "Precision": 0.992268041237114,
+      "Recall": 1.0,
+      "F1_Score": 0.9961190168175941,
+      "ROC_AUC": 1.0,
+      "FPR": 0.007792207792207788,
+      "TP_Raw": 14384,
+      "TN_Raw": 260,
+      "FP_Raw": 3,
+      "FN_Raw": 0
+    },
+    "rf10_t05": {
+      "Accuracy": 0.996103896103896,
+      "Precision": 0.992268041237114,
+      "Recall": 1.0,
+      "F1_Score": 0.9961190168175941,
+      "ROC_AUC": 1.0,
+      "FPR": 0.007792207792207788,
+      "TP_Raw": 14384,
+      "TN_Raw": 260,
+      "FP_Raw": 3,
+      "FN_Raw": 0
+    },
+    "crs_913": {
+      "Accuracy": 0.5833333333333334,
+      "Precision": 1.0,
+      "Recall": 0.16666666666666954,
+      "F1_Score": 0.2857142857142899,
+      "ROC_AUC": NaN,
+      "FPR": 0.0,
+      "TP_Raw": 683,
+      "TN_Raw": 263,
+      "FP_Raw": 0,
+      "FN_Raw": 13701
+    },
+    "crs_anom5": {
+      "Accuracy": 0.919331474772303,
+      "Precision": 1.0,
+      "Recall": 0.8386629495446208,
+      "F1_Score": 0.9122530584002155,
+      "ROC_AUC": NaN,
+      "FPR": 0.0,
+      "TP_Raw": 11677,
+      "TN_Raw": 263,
+      "FP_Raw": 0,
+      "FN_Raw": 2707
+    }
+  }
+}

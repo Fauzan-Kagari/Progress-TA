@@ -1,0 +1,42 @@
+{
+  "evaluated_at_utc": "2026-11-25T07:22:26Z",
+  "model_used": "/opt/ta-m4/models/rf_hybrid_waf_w15_full14_v2_server.joblib",
+  "threshold_used": 0.65,
+  "independent_staging_passed": 10,
+  "independent_staging_total": 10,
+  "overhead_summary": [
+    {
+      "Concurrency": 1,
+      "NoWAF_Mean_ms": 21.65,
+      "CRS_Mean_ms": 23.54,
+      "Hybrid_Mean_ms": 23.7,
+      "CRS_Overhead_vs_NoWAF_ms": 1.89,
+      "ML_Async_Overhead_vs_CRS_ms": 0.16,
+      "Total_Hybrid_Overhead_ms": 2.05,
+      "Throughput_NoWAF_RPS": 46.02,
+      "Throughput_Hybrid_RPS": 42.06
+    },
+    {
+      "Concurrency": 5,
+      "NoWAF_Mean_ms": 49.92,
+      "CRS_Mean_ms": 48.59,
+      "Hybrid_Mean_ms": 49.66,
+      "CRS_Overhead_vs_NoWAF_ms": -1.33,
+      "ML_Async_Overhead_vs_CRS_ms": 1.07,
+      "Total_Hybrid_Overhead_ms": -0.26,
+      "Throughput_NoWAF_RPS": 97.37,
+      "Throughput_Hybrid_RPS": 98.11
+    },
+    {
+      "Concurrency": 10,
+      "NoWAF_Mean_ms": 82.8,
+      "CRS_Mean_ms": 91.66,
+      "Hybrid_Mean_ms": 92.8,
+      "CRS_Overhead_vs_NoWAF_ms": 8.86,
+      "ML_Async_Overhead_vs_CRS_ms": 1.14,
+      "Total_Hybrid_Overhead_ms": 10.0,
+      "Throughput_NoWAF_RPS": 114.15,
+      "Throughput_Hybrid_RPS": 102.49
+    }
+  ]
+}

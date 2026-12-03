@@ -1,0 +1,21 @@
+# Dataset sekunder mentah berukuran besar (bisa download ulang dari Zenodo/Kaggle)
+russellmitchell_no-pcaps/
+archive/
+
+# Aplikasi mentah & dump database (sensitif / besar)
+rolepath.zip
+*.sql
+
+# Cache Python, Jupyter, Office lock & IDE
+__pycache__/
+*.pyc
+.vscode/
+.ipynb_checkpoints/
+~$*
+scripts_m4/soc_incidents_state.json
+
+# Versi PPT lama (simpan PPT Bimbingan.pptx & PPT Bimbingan - Final Clean.pptx)
+PPT Bimbingan - Lengkap.pptx
+PPT Bimbingan - Lengkap v2.pptx
+PPT Bimbingan - Final Bimbingan 2.pptx
+PPT Bimbingan - Final Bimbingan 2 (Revisi).pptx

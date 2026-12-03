@@ -1,0 +1,15 @@
+Feature,Group,Importance_14_Full,Importance_10_Behavior
+max_anomaly_score,G3_CRS_Signature,0.1890230752813287,0.0
+mean_crs_rule_count,G3_CRS_Signature,0.17243487401637383,0.0
+error_total_ratio,G2_Temporal_Window,0.13677568342849417,0.21950093830496809
+mean_num_params,G1_Request,0.1317549047301079,0.2418309213711456
+error_404_ratio,G2_Temporal_Window,0.10653337516907439,0.12641478551953855
+mean_payload_len,G1_Request,0.09040306669549622,0.17956939794173946
+std_interval,G2_Temporal_Window,0.08717058060157143,0.12269207865498184
+request_rate_per_sec,G2_Temporal_Window,0.026309718724812,0.029988678896837994
+mean_interval,G2_Temporal_Window,0.022185511818068923,0.026532239736084783
+unique_endpoints,G2_Temporal_Window,0.019477423548350883,0.019027446414194325
+sensitive_path_ratio,G1_Request,0.009921112663140061,0.015140507188910596
+max_payload_len,G1_Request,0.003967659569515472,0.01930300597159874
+scanner_rule_913_hits,G3_CRS_Signature,0.0031402551544501465,0.0
+ua_scanner_ratio,G3_CRS_Signature,0.0009027585992158343,0.0

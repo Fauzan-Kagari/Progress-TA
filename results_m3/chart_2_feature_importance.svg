@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="549" style="background:#ffffff;font-family:Segoe UI,Arial,sans-serif;border:1px solid #e2e8f0;border-radius:8px">
+<text x="360.0" y="28" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">Peringkat Feature Importance Random Forest (14 Fitur Hybrid)</text>
+<text x="235" y="62.96" text-anchor="end" font-size="12" fill="#334155">max_anomaly_score (G3)</text>
+<rect x="245" y="48" width="395" height="22" fill="#f1f5f9" rx="4"/>
+<rect x="245" y="48" width="339.4" height="22" fill="#8b5cf6" rx="4"/>
+<text x="592.4" y="62.96" font-size="12" font-weight="bold" fill="#0f172a">18.90%</text>
+<text x="235" y="96.96000000000001" text-anchor="end" font-size="12" fill="#334155">mean_crs_rule_count (G3)</text>
+<rect x="245" y="82" width="395" height="22" fill="#f1f5f9" rx="4"/>
+<rect x="245" y="82" width="309.6" height="22" fill="#8b5cf6" rx="4"/>
+<text x="562.6" y="96.96000000000001" font-size="12" font-weight="bold" fill="#0f172a">17.24%</text>
+<text x="235" y="130.96" text-anchor="end" font-size="12" fill="#334155">error_total_ratio (G2)</text>
+<rect x="245" y="116" width="395" height="22" fill="#f1f5f9" rx="4"/>
+<rect x="245" y="116" width="245.6" height="22" fill="#2563eb" rx="4"/>
+<text x="498.6" y="130.96" font-size="12" font-weight="bold" fill="#0f172a">13.68%</text>
+<text x="235" y="164.96" text-anchor="end" font-size="12" fill="#334155">mean_num_params (G1)</text>
+<rect x="245" y="150" width="395" height="22" fill="#f1f5f9" rx="4"/>
+<rect x="245" y="150" width="236.6" height="22" fill="#059669" rx="4"/>
+<text x="489.6" y="164.96" font-size="12" font-weight="bold" fill="#0f172a">13.18%</text>
+<text x="235" y="198.96" text-anchor="end" font-size="12" fill="#334155">error_404_ratio (G2)</text>
+<rect x="245" y="184" width="395" height="22" fill="#f1f5f9" rx="4"/>
+<rect x="245" y="184" width="191.3" height="22" fill="#2563eb" rx="4"/>
+<text x="444.3" y="198.96" font-size="12" font-weight="bold" fill="#0f172a">10.65%</text>
+<text x="235" y="232.96" text-anchor="end" font-size="12" fill="#334155">mean_payload_len (G1)</text>
+<rect x="245" y="218" width="395" height="22" fill="#f1f5f9" rx="4"/>
+<rect x="245" y="218" width="162.3" height="22" fill="#059669" rx="4"/>
+<text x="415.3" y="232.96" font-size="12" font-weight="bold" fill="#0f172a">9.04%</text>
+<text x="235" y="266.96" text-anchor="end" font-size="12" fill="#334155">std_interval (G2)</text>
+<rect x="245" y="252" width="395" height="22" fill="#f1f5f9" rx="4"/>
+<rect x="245" y="252" width="156.5" height="22" fill="#2563eb" rx="4"/>
+<text x="409.5" y="266.96" font-size="12" font-weight="bold" fill="#0f172a">8.72%</text>
+<text x="235" y="300.96" text-anchor="end" font-size="12" fill="#334155">request_rate_per_sec (G2)</text>
+<rect x="245" y="286" width="395" height="22" fill="#f1f5f9" rx="4"/>
+<rect x="245" y="286" width="47.2" height="22" fill="#2563eb" rx="4"/>
+<text x="300.2" y="300.96" font-size="12" font-weight="bold" fill="#0f172a">2.63%</text>
+<text x="235" y="334.96" text-anchor="end" font-size="12" fill="#334155">mean_interval (G2)</text>
+<rect x="245" y="320" width="395" height="22" fill="#f1f5f9" rx="4"/>
+<rect x="245" y="320" width="39.8" height="22" fill="#2563eb" rx="4"/>
+<text x="292.8" y="334.96" font-size="12" font-weight="bold" fill="#0f172a">2.22%</text>
+<text x="235" y="368.96" text-anchor="end" font-size="12" fill="#334155">unique_endpoints (G2)</text>
+<rect x="245" y="354" width="395" height="22" fill="#f1f5f9" rx="4"/>
+<rect x="245" y="354" width="35.0" height="22" fill="#2563eb" rx="4"/>
+<text x="288.0" y="368.96" font-size="12" font-weight="bold" fill="#0f172a">1.95%</text>
+<text x="235" y="402.96" text-anchor="end" font-size="12" fill="#334155">sensitive_path_ratio (G1)</text>
+<rect x="245" y="388" width="395" height="22" fill="#f1f5f9" rx="4"/>
+<rect x="245" y="388" width="17.8" height="22" fill="#059669" rx="4"/>
+<text x="270.8" y="402.96" font-size="12" font-weight="bold" fill="#0f172a">0.99%</text>
+<text x="235" y="436.96" text-anchor="end" font-size="12" fill="#334155">max_payload_len (G1)</text>
+<rect x="245" y="422" width="395" height="22" fill="#f1f5f9" rx="4"/>
+<rect x="245" y="422" width="7.1" height="22" fill="#059669" rx="4"/>
+<text x="260.1" y="436.96" font-size="12" font-weight="bold" fill="#0f172a">0.40%</text>
+<text x="235" y="470.96" text-anchor="end" font-size="12" fill="#334155">scanner_rule_913_hits (G3)</text>
+<rect x="245" y="456" width="395" height="22" fill="#f1f5f9" rx="4"/>
+<rect x="245" y="456" width="5.6" height="22" fill="#8b5cf6" rx="4"/>
+<text x="258.6" y="470.96" font-size="12" font-weight="bold" fill="#0f172a">0.31%</text>
+<text x="235" y="504.96" text-anchor="end" font-size="12" fill="#334155">ua_scanner_ratio (G3)</text>
+<rect x="245" y="490" width="395" height="22" fill="#f1f5f9" rx="4"/>
+<rect x="245" y="490" width="2.0" height="22" fill="#8b5cf6" rx="4"/>
+<text x="255.0" y="504.96" font-size="12" font-weight="bold" fill="#0f172a">0.09%</text>
+</svg>

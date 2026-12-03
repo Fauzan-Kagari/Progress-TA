@@ -1,0 +1,6 @@
+Normal_Tool,Persona,Total_Runs,Runs_With_FP_T05,Runs_With_FP_Nested,Total_Windows,FP_Windows_T05,Window_FPR_T05_Pct,FP_Windows_Nested,Window_FPR_Nested_Pct,Max_RF14_Prob,Mean_RF14_Prob
+benign_bot,fast_crawler,5,0,0,60,0,0.0,0,0.0,0.0107,0.001
+benign_bot,link_checker,5,1,1,52,3,5.77,3,5.77,0.6451,0.0531
+benign_bot,uptime_monitor,5,0,0,35,0,0.0,0,0.0,0.0052,0.0003
+user_sim,guest,10,0,0,46,0,0.0,0,0.0,0.2306,0.0056
+user_sim,student,10,0,0,70,0,0.0,0,0.0,0.1857,0.0127

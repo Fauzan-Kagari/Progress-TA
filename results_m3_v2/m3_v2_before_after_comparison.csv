@@ -1,0 +1,4 @@
+Metric_Setting,v1_Accuracy,v2_Accuracy,v1_Recall,v2_Recall,v1_FPR_Reported,v2_FPR_Weighted,Note
+"RF 14 Fitur Hybrid (Run-Balanced, T=0.50)",0.996103896103896,0.996103896103896,1.0,1.0,0.0114068441064638,0.007792207792207788,v1 FPR keliru memakai unweighted confusion_matrix (0.0114); v2 memakai weighted CM
+"RF 14 Fitur Hybrid (Run-Balanced, Nested Val T*)",0.996103896103896,0.996103896103896,1.0,1.0,0.0114068441064638,0.007792207792207788,Threshold dipilih murni lewat inner 4-fold GroupKFold tanpa melihat test fold
+"RF 10 Fitur Perilaku (Run-Balanced, T=0.50)",0.996103896103896,0.996103896103896,1.0,1.0,0.0114068441064638,0.007792207792207788,v1 FPR keliru memakai unweighted CM (0.0114); v2 konsisten dengan sample_weight

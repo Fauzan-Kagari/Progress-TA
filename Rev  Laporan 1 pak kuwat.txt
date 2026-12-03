@@ -1,0 +1,37 @@
+### **1. Perubahan di BAB I (Pendahuluan)**
+- **1.3 Batasan Masalah — Poin #5 (Halaman 11) *(WAJIB)*:**
+  - Saat ini masih tertulis dataset *hanya* berasal dari staging Rolepath.
+  - **Revisi:** Tambahkan bahwa *selain dataset primer staging Rolepath, penelitian juga memanfaatkan dataset sekunder publik (**AIT Log Data Set V2** dan **CSIC 2010**) untuk validasi eksternal lintas-server (cross-dataset validation) guna menguji generalisasi model terhadap anomali di luar Rolepath.*
+- **1.3 Batasan Masalah — Poin #2 & #7 (Halaman 10–11):**
+  - **Poin #2:** Tambahkan bahwa pada pengujian dataset sekunder, evaluasi turut mencakup pola pemindaian **`dirb` dan `wpscan`** (AIT V2) serta anomali HTTP (CSIC 2010).
+  - **Poin #7:** Tambahkan **`validasi lintas-dataset (cross-dataset)`** ke dalam daftar evaluasi.
+- **1.3 Batasan Masalah — Poin #8 (Halaman 11):**
+  - Ubah frasa *"dashboard monitoring internal"* menjadi **`"dashboard pemantauan berorientasi Security Operations Center (SOC) dengan fitur incident triage dan pemetaan MITRE ATT&CK"`**.
+- **1.2 Rumusan Masalah (#3) & 1.4 Tujuan (#3) *(Disarankan)*:**
+  - Tambahkan singkat di akhir Poin #3: **`"...serta menguji kemampuan generalisasi model pada dataset sekunder eksternal."`**
+
+---
+
+### **2. Perubahan di BAB II (Tinjauan Pustaka)**
+- **Tambahkan 2 Subbab Pendek di 2.2 Landasan Teori (cukup 1–2 paragraf masing-masing):**
+  1. **`2.2.8 Dataset Sekunder dan Validasi Lintas-Dataset`:** Menjelaskan secara ringkas **AIT Log Data Set V2** (log Apache nyata berlabel `dirb` & `wpscan`) dan **CSIC 2010 HTTP Dataset** (61.065 request HTTP normal vs anomali), serta konsep *domain shift* saat model diuji pada server berbeda.
+  2. **`2.2.9 Security Operations Center (SOC) dan MITRE ATT&CK`:** Menjelaskan konsep *Incident Queue*, *Triage*, *Mean Time to Detect (MTTD)*, *Auto-Containment*, serta pemetaan **MITRE ATT&CK `TA0043 Reconnaissance` / `T1595 Active Scanning`**.
+
+---
+
+### **3. Perubahan di DAFTAR PUSTAKA *(WAJIB Tambah 3 Referensi)***
+Karena kamu memakai AIT V2, CSIC 2010, dan MITRE ATT&CK, masukkan 3 referensi resmi ini (urut abjad APA sesuai format kalian):
+
+1. **Giménez, C. T., Villegas, A. P., & Marañón, G. Á. (2010).** *HTTP data set CSIC 2010.* Information Security Institute of CSIC (Spanish Research National Council).
+2. **Landauer, M., Skopik, F., Frank, M., Hotwagner, W., Wurzenberger, M., & Rauber, A. (2023).** Maintainable log datasets for evaluation of intrusion detection systems. *IEEE Transactions on Dependable and Secure Computing*, 20(4), 3466–3482. https://doi.org/10.1109/TDSC.2022.3201582 *(paper resmi AIT Log Data Set V2)*
+3. **MITRE Corporation. (n.d.).** *MITRE ATT&CK®: Active Scanning (T1595) — Reconnaissance (TA0043).* Diakses dari https://attack.mitre.org/techniques/T1595/
+
+---
+
+### **4. Bonus: 4 Typo Kecil yang Saya Temukan di PDF (Sekalian Dirapikan)**
+1. **Halaman 5 & 7:** Nama Pembimbing II tertulis **`Arief Fitra Setrawan`** — pastikan kembali apakah ejaan resminya **`Arif Fitra Setyawan`** (seperti di PPT/proposal).
+2. **Halaman 6 (Halaman Pengesahan):** Ketiga kolom tim penguji tertulis **`Penguji I,`** semua (seharusnya `Penguji I,`, `Penguji II,`, `Penguji III,`).
+3. **Halaman 8 (Latar Belakang):** Ada tanda baca ganda **`web,.`** di paragraf 2, dan awal paragraf 3 huruf kecil **`pengelola sistem...`** (seharusnya `Pengelola sistem...`).
+4. **Halaman 11 (Batasan #5):** Ada spasi berlebih setelah kurung buka: **`( pengguna sah...`**.
+
+Kalau kamu mau, aku bisa langsung buatkan teks siap *copy-paste* untuk revisi **Batasan #5/#8** serta draf **Subbab 2.2.8 & 2.2.9**!
